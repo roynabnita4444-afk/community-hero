@@ -1,0 +1,28 @@
+# Firebase App Hosting configuration file
+# Reference: https://firebase.google.com/docs/app-hosting/configure
+
+headers:
+  - glob: '/**'
+    headers:
+      - key: X-Frame-Options
+        value: DENY
+
+env:
+  # Public variables (required during Next.js compile/build time)
+  - variable: NEXT_PUBLIC_SUPABASE_URL
+    value: https://ujygvqpaxdeeuewxikha.supabase.co
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NEXT_PUBLIC_SUPABASE_ANON_KEY
+    value: sb_publishable_USZU7ysX0LDi-ksqLFu2xA_6jTYc8zC
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NEXT_PUBLIC_GOOGLE_MAPS_KEY
+    value: AIzaSyBsFUP2psBH7u_xkuGSCFuBCJGNRZ_OqzA
+    availability:
+      - BUILD
+      - RUNTIME
