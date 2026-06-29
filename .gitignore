@@ -37,6 +37,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# temporary installer downloads
+/temp-gcloud/
+/GoogleCloudSDKInstaller.exe
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
