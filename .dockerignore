@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+.gitignore
+.env*.local
+README.md
+Dockerfile
+.dockerignore
+Walkthrough.md
+task.md
+implementation_plan.md
+CORTEX_REPORTS/
+.agents/
